@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- https://www.geeksforgeeks.org/html/how-to-create-netflix-login-page-in-html-css/ ref not used -->
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="/assets/meta.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Netflix</title>
+</head>
+
+<body>
+    <div class="pseudo"></div>
+
+    <nav id="navbar">
+        <a href="#" id="mainlink"> <img src="assets/logo.png" alt="" id="navimg"> </a>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <form class="form">
+                <div class="up">
+                    <div class="title">
+                        <h1>Sign In</h1>
+                    </div>
+
+                    <input type="email" id="email" placeholder="Email" class="field">
+                    <input type="password" id="password" placeholder="Password" class="field">
+                    <input type="submit" id="button" class="but" value="Sign In">
+
+                    <h3 class="or">OR</h3>
+
+                    <button id="button2" class="but">Use a Sign-In Code</button>
+
+                    <u><a href="https://www.netflix.com/br/loginhelp" class="forgot" target="_blank">Forgot password?</a></u>
+                </div>
+
+                <div class="do">
+                    <div class="check">
+                        <input type="checkbox" id="remember" style="margin-right: 8px;"><label>Remember me</label>
+                    </div>
+
+                    <div class="newy">
+                        <p id="new">New to Netflix?</p> <a href="https://www.netflix.com/br/" id="signup" style="text-decoration: none;">Sign-Up now.</a>
+                    </div>
+
+                    <div class="learn">
+                        <h5 class="mini" style="margin-bottom: 7px;">This page is protected by Google reCAPTCHA to ensure you're not a bot.</h5>
+                        <a href="#" id="learn">Learn more.</a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="fcont">
+            <div class="para">
+                <p id="pp">Questions? Call 0800 591 8943 (Toll-Free)</p>
+            </div>
+            
+            <div class="mid">
+                <a href="https://help.netflix.com/support/412" class="footer-links" id="faq">FAQ</a>
+                <a href="https://help.netflix.com/" class="footer-links" id="help">Help Center</a>
+                <a href="https://help.netflix.com/legal/termsofuse" class="footer-links" id="terms">Terms of Use</a>
+                <a href="https://help.netflix.com/legal/privacy" class="footer-links" id="privacy">Privacy</a>
+                <a href="https://www.netflix.com/br/login?serverState=%7B%22realm%22%3A%22growth%22%2C%22name%22%3A%22LOGIN%22%2C%22clcsSessionId%22%3A%22c038643c-e603-41d1-ad3a-c03dd2f3ee07%22%2C%22sessionContext%22%3A%7B%22session-breadcrumbs%22%3A%7B%22funnel_name%22%3A%22loginWeb%22%7D%7D%7D#" class="footer-links" id="coo">Cookie Preferences</a>
+                <a href="https://help.netflix.com/legal/corpinfo" class="footer-links" id="inf">Corporate Information</a>
+            </div>
+
+            <div class="idiom">
+                <div class="select-cont">
+                    <div class="ic-t">
+                        <img src="assets/translate.png" alt="T">
+                    </div>
+                    <select id="languags">
+                        <option value="eng" class="ops" selected="">English</option>
+                        <option value="port" class="ops">Português</option>
+                    </select>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
